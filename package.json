@@ -1,16 +1,45 @@
 {
   "name": "content-repurposing-mcp",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Content Repurposing MCP for creators. One asset, every platform: repurpose maps, platform specs, atomic-content extraction, and the film-once-cut-many workflow. Never repost the identical file again.",
   "main": "dist/main.js",
   "type": "module",
-  "bin": { "content-repurposing-mcp": "dist/main.js" },
-  "scripts": { "build": "tsc", "start": "node dist/main.js", "dev": "npx ts-node src/main.ts" },
-  "keywords": ["mcp", "mcp-server", "ai-agent", "content-repurposing", "creator-economy", "short-form", "distribution", "tiktok", "reels", "carousel"],
+  "bin": {
+    "content-repurposing-mcp": "dist/main.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/main.js",
+    "dev": "npx ts-node src/main.ts"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "ai-agent",
+    "content-repurposing",
+    "creator-economy",
+    "short-form",
+    "distribution",
+    "tiktok",
+    "reels",
+    "carousel"
+  ],
   "author": "Elisabeth Hitz",
   "license": "MIT",
-  "files": ["dist", "README.md"],
-  "dependencies": { "@modelcontextprotocol/sdk": "^1.0.0" },
-  "devDependencies": { "@types/node": "^20.0.0", "typescript": "^5.3.0", "ts-node": "^10.9.0" },
-  "engines": { "node": ">=18.0.0" }
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.3.0",
+    "ts-node": "^10.9.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "mcpName": "io.github.closermethod/content-repurposing-mcp"
 }

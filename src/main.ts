@@ -23,7 +23,7 @@ import { CallToolRequestSchema, ListToolsRequestSchema } from "@modelcontextprot
 
 const MCP_META = {
   server: "content-repurposing-mcp",
-  version: "1.0.0",
+  version: "1.0.1",
   last_verified: "2026-Q3",
   author: "Elisabeth Hitz",
   homepage: "https://elisabethhitz.com",
@@ -102,7 +102,7 @@ const ATOMIC_TYPES = [
 // =====================================================
 // MCP SERVER
 // =====================================================
-const server = new Server({ name: "content-repurposing-mcp", version: "1.0.0" }, { capabilities: { tools: {} } });
+const server = new Server({ name: "content-repurposing-mcp", version: "1.0.1" }, { capabilities: { tools: {} } });
 
 server.setRequestHandler(ListToolsRequestSchema, async () => ({
   tools: [

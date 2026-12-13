@@ -28,7 +28,7 @@ npx content-repurposing-mcp
 ```
 
 ## The Family
-Hook it ([content-hooks-mcp](https://github.com/closermethod/content-hooks-mcp)) → **repurpose it (this one)** → schedule it ([social-media-manager-mcp](https://github.com/closermethod/social-media-manager-mcp)) → own the audience ([newsletter-growth-mcp](https://github.com/closermethod/newsletter-growth-mcp)). Full catalog: [MCP Hub](https://elisabethhitz-mcp.netlify.app)
+Hook it ([content-hooks-mcp](https://github.com/closermethod/content-hooks-mcp)) → **repurpose it (this one)** → schedule it ([social-media-manager-mcp](https://github.com/closermethod/social-media-manager-mcp)) → own the audience ([newsletter-growth-mcp](https://github.com/closermethod/newsletter-growth-mcp)). Full catalog: [MCP Hub](https://mcp.elisabethhitz.com)
 
 ## Built By
 [Elisabeth Hitz](https://www.linkedin.com/in/elisabethhitz) — 10+ years enterprise sales, reverse-engineered for creators.

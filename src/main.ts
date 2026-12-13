@@ -1,20 +1,20 @@
 #!/usr/bin/env node
 /**
  * Content Repurposing MCP Server v1.0
- * By Elisabeth Hitz — one asset, every platform. The "film once, cut many" engine.
+ * By Elisabeth Hitz, one asset, every platform. The "film once, cut many" engine.
  *
  * 6 tools that take a single piece of content and map it to every format you post:
  * platform specs, adaptation rules, atomic-content extraction, and the batch workflow.
  *
  * The premise: creators burn out making NEW content daily. The leverage is making ONE
- * strong thing and adapting it correctly for each platform — not reposting the identical
+ * strong thing and adapting it correctly for each platform, not reposting the identical
  * file (which the algorithm and the audience both punish).
  *
  * This MCP does NOT generate finished content. It returns the adaptation rules and
  * workflow; your agent supplies the source asset.
  *
  * DISCLAIMER: Structured repurposing frameworks from documented practice. Platform
- * specs drift — treat numbers as current-practice ranges as of last_verified.
+ * specs drift, treat numbers as current-practice ranges as of last_verified.
  */
 
 import { Server } from "@modelcontextprotocol/sdk/server/index.js";
@@ -42,7 +42,7 @@ const PLATFORM_SPECS: Record<string, any> = {
   reel_carousel: { aspect: "4:5 or 1:1", ideal_length: "6-10 slides", caption: "Slide 1 = the hook headline. Caption expands the story.", hashtags: "3-5", hook_rule: "Slide 1 must stop the scroll on its own. Slide 2 = the promise.", cadence_note: "High saves + shares. Best for teaching/lists. Repurpose video points into slides." },
   x_thread: { aspect: "text / 16:9 clips", ideal_length: "5-9 tweets", caption: "Tweet 1 is the hook and must stand alone.", hashtags: "0-1 (X hashtags rarely help)", hook_rule: "Tweet 1 carries a specific claim or receipt. No 'a thread 🧵' filler.", cadence_note: "Replies drive reach. Post the payoff, don't tease." },
   linkedin: { aspect: "text / 4:5 video", ideal_length: "3-6 short paragraphs", caption: "Line 1 hook, whitespace, one idea per line, '...more' break.", hashtags: "3-5 professional", hook_rule: "Lead with a story or a receipt, not a lesson. Authority tone.", cadence_note: "Native video + document posts perform. Engagement-bait decays." },
-  newsletter: { aspect: "text", ideal_length: "expand the full idea", caption: "Subject sells the open; first line sells the read.", hashtags: "n/a", hook_rule: "This is the DEEP version — deliver more than the short-form did.", cadence_note: "Owned audience. The repurpose destination that you keep forever." }
+  newsletter: { aspect: "text", ideal_length: "expand the full idea", caption: "Subject sells the open; first line sells the read.", hashtags: "n/a", hook_rule: "This is the DEEP version, deliver more than the short-form did.", cadence_note: "Owned audience. The repurpose destination that you keep forever." }
 };
 
 // =====================================================
@@ -53,7 +53,7 @@ const REPURPOSE_MAP: Record<string, any> = {
     source: "A long-form video, talk, or livestream (5-60 min).",
     yields: [
       { target: "shorts / reels / tiktok", how: "Cut 3-8 self-contained 20-40s clips, each around ONE point with its own hook re-cut for the platform." },
-      { target: "reel_carousel", how: "Turn the 3-5 key points into carousel slides — one point per slide, hook headline on slide 1." },
+      { target: "reel_carousel", how: "Turn the 3-5 key points into carousel slides, one point per slide, hook headline on slide 1." },
       { target: "x_thread", how: "The outline becomes the thread: one point per tweet, tweet 1 = the strongest claim." },
       { target: "linkedin", how: "The single sharpest insight becomes one story-led post." },
       { target: "newsletter", how: "The whole thing, expanded, as the deep version with your commentary." }
@@ -91,12 +91,12 @@ const REPURPOSE_MAP: Record<string, any> = {
 // ATOMIC CONTENT EXTRACTION
 // =====================================================
 const ATOMIC_TYPES = [
-  { type: "pull_quote", how: "A single sharp sentence — becomes a graphic, a tweet, a hook, a carousel slide." },
-  { type: "clip", how: "A 20-60s self-contained moment — becomes a short/reel/tiktok." },
-  { type: "stat_or_receipt", how: "A number or proof point — becomes a hook ('I did X in Y') or a slide." },
-  { type: "step_or_list", how: "A how-to or list — becomes a carousel or a thread." },
-  { type: "story_beat", how: "A narrative moment — becomes a storytime short or a LinkedIn opener." },
-  { type: "question", how: "A question your content answers — becomes a hook or a comment-seed caption." }
+  { type: "pull_quote", how: "A single sharp sentence, becomes a graphic, a tweet, a hook, a carousel slide." },
+  { type: "clip", how: "A 20-60s self-contained moment, becomes a short/reel/tiktok." },
+  { type: "stat_or_receipt", how: "A number or proof point, becomes a hook ('I did X in Y') or a slide." },
+  { type: "step_or_list", how: "A how-to or list, becomes a carousel or a thread." },
+  { type: "story_beat", how: "A narrative moment, becomes a storytime short or a LinkedIn opener." },
+  { type: "question", how: "A question your content answers, becomes a hook or a comment-seed caption." }
 ];
 
 // =====================================================
@@ -163,15 +163,15 @@ server.setRequestHandler(CallToolRequestSchema, async (request) => {
       workflow: [
         { step: 1, do: "Make ONE strong long asset (video, podcast, essay) around a single idea you can defend." },
         { step: 2, do: "Extract atomic pieces (get: pull quotes, clips, stats, steps, story beats, questions)." },
-        { step: 3, do: "Map each piece to a platform (get_repurpose_map) and adapt it (adapt_for_platform) — new hook, new caption per platform." },
+        { step: 3, do: "Map each piece to a platform (get_repurpose_map) and adapt it (adapt_for_platform), new hook, new caption per platform." },
         { step: 4, do: "Schedule across the week so one asset feeds 5-8 posts (hand to social-media-manager-mcp for the calendar)." },
-        { step: 5, do: "The newsletter gets the deep version — the owned-audience destination for everything above." }
+        { step: 5, do: "The newsletter gets the deep version, the owned-audience destination for everything above." }
       ],
       payoff: "One filming session becomes a week of platform-native content. That's the leverage.",
       never: "Cross-posting the identical file. Same content ≠ same file. Adapt or it reads as filler."
     });
   }
-  if (name === "get_full_pack") return wrap({ pack: "Content Repurposing MCP — Complete Library v1.0", author: "Elisabeth Hitz", modules: { repurpose_map: REPURPOSE_MAP, platform_specs: PLATFORM_SPECS, atomic_types: ATOMIC_TYPES } });
+  if (name === "get_full_pack") return wrap({ pack: "Content Repurposing MCP, Complete Library v1.0", author: "Elisabeth Hitz", modules: { repurpose_map: REPURPOSE_MAP, platform_specs: PLATFORM_SPECS, atomic_types: ATOMIC_TYPES } });
   return wrap({ error: "Unknown tool" });
 });
 

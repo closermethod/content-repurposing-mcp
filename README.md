@@ -6,7 +6,7 @@
 
 ## Why This Exists
 
-Creators burn out making NEW content daily. The leverage is making ONE strong thing and adapting it correctly for each platform — not reposting the identical file (which the algorithm and the audience both punish). This MCP maps any source asset to every format and gives the exact adaptation rules.
+Creators burn out making NEW content daily. The leverage is making ONE strong thing and adapting it correctly for each platform, not reposting the identical file (which the algorithm and the audience both punish). This MCP maps any source asset to every format and gives the exact adaptation rules.
 
 ## 6 Tools
 
@@ -31,6 +31,6 @@ npx content-repurposing-mcp
 Hook it ([content-hooks-mcp](https://github.com/closermethod/content-hooks-mcp)) → **repurpose it (this one)** → schedule it ([social-media-manager-mcp](https://github.com/closermethod/social-media-manager-mcp)) → own the audience ([newsletter-growth-mcp](https://github.com/closermethod/newsletter-growth-mcp)). Full catalog: [MCP Hub](https://mcp.elisabethhitz.com)
 
 ## Built By
-[Elisabeth Hitz](https://www.linkedin.com/in/elisabethhitz) — 10+ years enterprise sales, reverse-engineered for creators.
+[Elisabeth Hitz](https://www.linkedin.com/in/elisabethhitz), 10+ years enterprise sales, reverse-engineered for creators.
 
 License: MIT
